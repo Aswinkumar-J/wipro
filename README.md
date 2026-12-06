@@ -330,9 +330,3 @@ After execution completes, reports are generated automatically under `reports/`:
 - **Mobile (`@mobile`):** Launch `ApiDemos`, navigate to `Preference -> 3. Preference dependencies`, toggle WiFi checkbox, and persist WiFi settings text.
 
 ---
-
-## 18. Known Limitations
-
-- **Public Demo Targets:** SauceDemo and Restful-Booker are shared public sandboxes; occasional network latency or Restful-Booker periodic database resets may affect live runs.
-- **Mobile Execution Prerequisites:** `@mobile` tests require a local Appium 2 server, Android emulator/device, and `ApiDemos-debug.apk` to be present; without them, mobile tests will fail at driver initialization rather than silently skipping.
-- **Sequential Default:** `TestRunner` defaults to `parallel = false` to avoid rate-limiting on public demo endpoints, though all framework drivers and reporting utilities are `ThreadLocal`-safe.
